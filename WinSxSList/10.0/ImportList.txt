@@ -69,6 +69,8 @@ Microsoft-Windows-Media-Format-Package
 Microsoft-Windows-Media-Format-WOW64-Package
 ;XPS 服务（Microsoft XPS 文档写入程序）
 Microsoft-Windows-Printing-XPSServices-Package
+;Microsoft Defender 防病毒和恶意软件特征库
+Windows-Defender-AM-Default-Definitions-Package
 ;--------------------------------------------------------------------------------
 ;分割线以下为移除的组件  以上为Windows 功能的组件
 ;杀毒
