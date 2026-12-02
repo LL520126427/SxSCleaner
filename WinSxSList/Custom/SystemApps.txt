@@ -11,10 +11,6 @@ Microsoft.Windows.AugLoop.CBS_
 Microsoft.Windows.PinningConfirmationDialog_
 ;安全移除硬件
 Microsoft.Windows.XGpuEjectDialog_
-MicrosoftWindows.Client.AIX_
-MicrosoftWindows.Client.CoreAI_
-MicrosoftWindows.Client.OOBE_
-MicrosoftWindows.Client.Photon_
 ;指定访问锁定应用
 Microsoft.Windows.AssignedAccessLockApp_
 ;内容传递管理器
